@@ -1,0 +1,18 @@
+{
+  "services": [
+    {
+      "name": "ReadVault",
+      "label": "com.readvault.app",
+      "url": "http://localhost:3001",
+      "health": "http://[::1]:8080/healthz",
+      "log": "~/Library/Logs/readvault.log"
+    },
+    {
+      "name": "bgtracking",
+      "label": "com.bgtracking.server",
+      "url": "http://localhost:8000",
+      "health": "http://127.0.0.1:8000/healthz",
+      "log": "~/Library/Logs/bgtracking.log"
+    }
+  ]
+}

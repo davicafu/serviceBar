@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.servicebar.app</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>@APP@/Contents/MacOS/servicebar</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<!-- Relaunch after a crash, but not after "Quit servicebar". -->
+	<key>KeepAlive</key>
+	<dict>
+		<key>SuccessfulExit</key>
+		<false/>
+	</dict>
+	<key>ProcessType</key>
+	<string>Interactive</string>
+	<key>StandardErrorPath</key>
+	<string>@HOME@/Library/Logs/servicebar.log</string>
+</dict>
+</plist>
